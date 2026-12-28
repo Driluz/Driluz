@@ -1,20 +1,21 @@
-# Hi 👋, I'm Adriano Luz
+Hi 👋, I'm Adriano Luz
 
-**Systems Analyst | Data Science Student | Python & AI Automation**
+Systems & IT Automation Analyst | Healthcare IT (ERP TASY) | Data Science Student | Python & AI Automation
 
-I am a Systems Analyst with a strong background in development and IT support, currently working at one of the largest hospitals in Latin America. I specialize in healthcare technology and **ERP TASY**.
+👨‍💻 About Me
 
-### 👨‍💻 About Me
-- 🎓 I am currently pursuing a postgraduate degree in **Data Science**.
-- 🚀 My main focus right now is on **Python, Machine Learning, and AI Automations** to optimize IT workflows (such as creating custom AI assistants for service desks and system monitoring scripts).
-- 💡 I have solid experience in systems analysis, development, and database management.
-- 🌱 I am constantly learning and building solutions that bridge healthcare IT with data-driven technologies.
+⚙️ I am a Systems and IT Automation Analyst with a, background in software development and IT support, currently working in the healthcare sector at Hospital Sírio-Libanês in São Paulo — ranked #2 in Latin America (Top 80 globally) in Newsweek's World's Best Hospitals 2026, awarded the maximum 5-star rating in the Global Hospital Rating 2026. I specialize in IT workflow automation, healthcare technology, and ERP TASY.
 
-### 🛠️ Tech Stack & Skills
-- **Languages:** Python, Java, JavaScript, SQL (Oracle)
-- **Data & AI:** Data Science, Machine Learning, AI Integration
-- **Systems & Tools:** ERP TASY, Database Management
+🎓 Pursuing a postgraduate degree in Data Science.
 
-### 📫 Let's Connect!
-- **LinkedIn:** [@adrianoluz-web](https://linkedin.com/in/adrianoluz-web)
-- **Email:** adrianoluz.suporte@gmail.com
+🚀 My main focus is on Python, Machine Learning, and AI Automations to optimize IT workflows (such as building custom AI assistants for service desks and automated system monitoring scripts).
+
+🌱 Constantly learning and building solutions that bridge healthcare excellence with intelligent automation and data-driven technologies.
+
+🛠️ Tech Stack & Skills
+
+Languages: Python, Java, JavaScript, SQL (Oracle)
+
+Automation, Data & AI: IT Process Automation, Data Science, Machine Learning, AI Integration
+
+Systems & Healthcare IT: ERP TASY, Database Management
