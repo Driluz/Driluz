@@ -19,3 +19,6 @@ Languages: Python, Java, JavaScript, SQL (Oracle)
 Automation, Data & AI: IT Process Automation, Data Science, Machine Learning, AI Integration
 
 Systems & Healthcare IT: ERP TASY, Database Management
+
+
+Professional Account: https://github.com/adrianoluz-hsl
