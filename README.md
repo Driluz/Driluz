@@ -20,4 +20,4 @@ Automation, Data & AI: IT Process Automation, Data Science, Machine Learning, AI
 
 Systems & Healthcare IT: ERP TASY, Database Management
 
-Professional Account: https://github.com/adrianoluz-hsl
+
